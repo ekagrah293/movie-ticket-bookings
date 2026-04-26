@@ -1,0 +1,6 @@
+node_modules
+.env
+ticket-backend/node_modules
+ticket-frontend/node_modules
+build
+dist
